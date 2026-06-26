@@ -1,0 +1,21 @@
+{
+  "name": "SoulSpace",
+  "short_name": "SoulSpace",
+  "description": "An AI-powered emotional wellbeing companion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0F",
+  "theme_color": "#6D5EF5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle", "social"],
+  "screenshots": [],
+  "prefer_related_applications": false
+}

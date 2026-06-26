@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0A0A0F;
+  --color-foreground: #F4F4F5;
+  --color-primary: #6D5EF5;
+  --color-primary-light: #8B7CF8;
+  --color-primary-lighter: #A78BFA;
+  --color-accent: #00D4FF;
+  --color-surface: #12121A;
+  --color-surface-light: #1A1A24;
+  --color-muted: #71717A;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-glass: rgba(255, 255, 255, 0.03);
+  --font-sans: var(--font-inter), var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #6D5EF5 0%, #A78BFA 50%, #00D4FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.shadow-glow {
+  box-shadow: 0 0 60px rgba(109, 94, 245, 0.15), 0 0 120px rgba(109, 94, 245, 0.05);
+}
+
+.shadow-glow-accent {
+  box-shadow: 0 0 40px rgba(0, 212, 255, 0.2);
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.05); }
+}
+
+.animate-breathe {
+  animation: breathe 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.bg-gradient-radial {
+  background: radial-gradient(ellipse at top, rgba(109, 94, 245, 0.15) 0%, transparent 50%),
+              radial-gradient(ellipse at bottom right, rgba(0, 212, 255, 0.08) 0%, transparent 50%),
+              #0A0A0F;
+}
+
+.bg-midnight {
+  background: radial-gradient(ellipse at top, rgba(139, 92, 246, 0.12) 0%, transparent 50%),
+              radial-gradient(ellipse at bottom, rgba(251, 146, 60, 0.06) 0%, transparent 50%),
+              #0D0A12;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(109, 94, 245, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(109, 94, 245, 0.5);
+}
+
+::selection {
+  background: rgba(109, 94, 245, 0.4);
+  color: white;
+}
